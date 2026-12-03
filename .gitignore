@@ -2,3 +2,6 @@ work/
 
 # Arquivos temporários do Word
 ~$*
+
+# Documentos de pesquisa ficam no Google Drive
+manuscrito_rsp_*.docx
